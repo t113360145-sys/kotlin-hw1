@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Lab2</string>
+
+    <!-- 畫面文字集中管理，不寫死在 layout 裡 -->
+    <string name="hint_name">請輸入玩家姓名</string>
+    <string name="msg_start">請輸入姓名以開始遊戲</string>
+    <string name="scissor">剪刀</string>
+    <string name="stone">石頭</string>
+    <string name="paper">布</string>
+    <string name="btn_mora">猜拳</string>
+    <string name="label_name">名字</string>
+    <string name="label_winner">勝利者</string>
+    <string name="label_my_mora">我方出拳</string>
+    <string name="label_target_mora">電腦出拳</string>
+</resources>

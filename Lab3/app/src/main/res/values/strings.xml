@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Lab3</string>
+
+    <!-- 畫面文字集中管理，不寫死在 layout 與程式碼裡 -->
+    <string name="hint_name">請輸入玩家姓名</string>
+    <string name="msg_start">請輸入姓名以開始遊戲</string>
+    <string name="scissor">剪刀</string>
+    <string name="stone">石頭</string>
+    <string name="paper">布</string>
+    <string name="btn_mora">猜拳</string>
+    <string name="label_name">名字</string>
+    <string name="label_winner">勝利者</string>
+    <string name="label_my_mora">我方出拳</string>
+    <string name="label_target_mora">電腦出拳</string>
+
+    <!-- 猜拳結果：%1$s 會被替換成實際內容 -->
+    <string name="result_name">名字\n%1$s</string>
+    <string name="result_winner">勝利者\n%1$s</string>
+    <string name="result_my_mora">我方出拳\n%1$s</string>
+    <string name="result_target_mora">電腦出拳\n%1$s</string>
+    <string name="draw">平手</string>
+    <string name="computer">電腦</string>
+    <string name="msg_need_name">請輸入玩家姓名</string>
+    <string name="msg_draw">平局，請再試一次！</string>
+    <string name="msg_win">恭喜你獲勝了！！！</string>
+    <string name="msg_lose">可惜，電腦獲勝了！</string>
+</resources>
